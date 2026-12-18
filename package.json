@@ -1,0 +1,32 @@
+{
+  "name": "brets-search-hub",
+  "private": true,
+  "version": "1.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "scripts/start-hub.sh",
+    "dev:ui": "vite --port 4320",
+    "dev:agent": "node agent/server.ts",
+    "build": "vite build",
+    "preview": "vite preview --port 4320",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.agent.json --noEmit",
+    "test": "node --test \"agent/*.test.ts\"",
+    "smoke": "node agent/smoke-test.ts"
+  },
+  "dependencies": {
+    "playwright-core": "^1.52.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
